@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="ISO-8859-1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SkillSwap - Home</title>
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link
+  href="https://fonts.googleapis.com/css2?family=Montserrat&family=Poppins:wght@400;500;600&display=swap"
+  rel="stylesheet"
+/>
+<style>
+body {
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #f5fefd, #d8f5ef);
+    color: #333;
+    scroll-behavior: smooth;
+}
+h1,h2,h3{ font-family: "Montserrat", sans-serif; }
+.navbar {
+    background-color: #0ab68b;
+}
+.navbar-brand, .nav-link, .dropdown-item {
+    color: white !important;
+    font-weight: 500;
+}
+.dropdown-menu { background-color: #0b2545; }
+.dropdown-item:hover { background-color: rgba(255,255,255,0.1); }
+
+.hero {
+    height:70vh; /* Almost full screen */
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-bg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgb(1 104 79 / 60%);
+    z-index: 2;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 3;
+    max-width: 700px;
+    padding: 20px;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    color: #fff;
+}
+
+.hero-content p {
+    font-size: 1.25rem;
+    margin-bottom: 30px;
+}
+
+.btn-teal-gradient {
+    background: linear-gradient(135deg,#0ab68b,#07936a);
+    color: white;
+    font-weight: bold;
+    border: none;
+    padding: 12px 30px;
+    transition: all 0.3s ease;
+    border-radius: 50px;
+}
+
+.btn-teal-gradient:hover {
+    background: linear-gradient(135deg,#07936a,#05644f);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.section { padding: 60px 20px; }
+.feature {
+    text-align: center;
+    background: white;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0px 6px 15px rgba(0,0,0,0.05);
+    transition: transform 0.2s ease-in-out;
+}
+.feature:hover { transform: translateY(-5px); }
+
+.card-icon {
+    font-size: 3rem;
+    color: #0ab68b;
+    margin-bottom: 15px;
+}
+
+.testimonial {
+    background: #0ab68b;
+    color: white;
+    border-radius: 15px;
+    padding: 30px;
+    margin: 20px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+.testimonial p { font-size: 1rem; }
+.testimonial h5 { margin-top: 15px; font-weight: 600; }
+
+.cta {
+    text-align: center;
+    background: linear-gradient(120deg, #0ab68b, #089e77);
+    color: white;
+    padding: 60px 20px;
+    border-radius: 15px;
+    margin-top: 60px;
+}
+.cta h2 { font-weight: 700; margin-bottom: 20px; }
+.cta .btn { font-size: 1.2rem; padding: 12px 30px; }
+
+footer {
+    background-color: #09a17b;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    margin-top: 50px;
+}
+.feature-card {
+    background:white;
+    border-radius:20px;
+    padding:20px;
+    text-align:center;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.feature-card:hover { 
+    transform: translateY(-5px); 
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15); 
+}
+.feature-card h4 { font-weight:600; margin-bottom:10px; }
+.feature-card p { color:#555; font-size:0.95rem; }
+.feature-card img { border-radius:15px; 
+width:280px;
+height:300px;}
+
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">SkillSwap</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown">
+      <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavDropdown">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonials</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="loginDropdown" role="button" data-bs-toggle="dropdown">Login</a>
+          <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="loginDropdown">
+            <li><a class="dropdown-item" href="Alogin.jsp">Admin Login</a></li>
+            <li><a class="dropdown-item" href="Ulogin.jsp">User Login</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero position-relative text-center d-flex align-items-center justify-content-center">
+  <!-- Background Image -->
+  <img src="home.jpg" alt="Hero Background" class="hero-bg">
+
+  <!-- Overlay Gradient -->
+  <div class="hero-overlay"></div>
+
+  <!-- Content -->
+  <div class="hero-content text-white">
+    <h1 class="display-4 fw-bold">Exchange Skills, Not Money</h1>
+    <p class="lead mt-3">Join a community where students help each other grow through knowledge sharing.</p>
+    <a href="Ulogin.jsp" class="btn btn-teal-gradient btn-lg mt-4">Get Started</a>
+  </div>
+</section>
+
+<!-- About Us Section -->
+<section id="about" class="section">
+  <div class="container">
+    <h2 class="text-center mb-4" style="color: #0b2545;">About Us</h2>
+    <p class="text-center fs-5 mb-4">
+      SkillSwap is a student-driven skill exchange platform where learning is free and community-powered. 
+      Each individual has unique knowledge to share.
+    </p>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="feature">
+          <h4>Our Mission</h4>
+          <p>Create a trusted space for students to freely exchange skills and knowledge.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="feature">
+          <h4>Our Vision</h4>
+          <p>Build a global learning network where collaboration replaces competition.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="feature">
+          <h4>Why Join Us</h4>
+          <p>Because your skills matter - and so do the skills of those around you. </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Skill Sessions Section -->
+<section id="sessions" class="section">
+  <h2 class="text-center mb-4" style="color: #0b2545;">Our Skill Sessions</h2>
+  <div class="container">
+    <div class="row g-4">
+      
+      <!-- Painting Card -->
+      <div class="col-md-3">
+        <div class="feature-card">
+          <img src="painting.jpg" alt="Painting Session" class="img-fluid rounded-top mb-3">
+          <h4>Painting</h4>
+          <p>Learn different painting techniques from peers and express your creativity.</p>
+        </div>
+      </div>
+
+      <!-- Guitar Card -->
+      <div class="col-md-3">
+        <div class="feature-card">
+          <img src="guitar.jpg" alt="Guitar Session" class="img-fluid rounded-top mb-3">
+          <h4>Guitar</h4>
+          <p>Join guitar sessions to learn chords, strumming patterns, and play your favorite songs.</p>
+        </div>
+      </div>
+
+      <!-- Programming Card -->
+      <div class="col-md-3">
+        <div class="feature-card">
+          <img src="programming.jpg" alt="Programming Session" class="img-fluid rounded-top mb-3">
+          <h4>Programming</h4>
+          <p>Sharpen your coding skills with hands-on sessions in various programming languages.</p>
+        </div>
+      </div>
+
+      <!-- Sports Card -->
+      <div class="col-md-3">
+        <div class="feature-card">
+          <img src="sports.jpg" alt="Sports Session" class="img-fluid rounded-top mb-3">
+          <h4>Chess</h4>
+          <p>Participate in chess sessions to stay active, learn teamwork, and enjoy friendly competitions.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- Services Section -->
+<section id="services" class="section">
+  <div class="container">
+    <h2 class="text-center mb-5" style="color: #0b2545;">Our Services</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="feature">
+          <div class="card-icon">&#128218;</div>
+          <h4>Learn New Skills</h4>
+          <p>Attend free sessions from fellow students on a variety of topics.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="feature">
+          <div class="card-icon">&#128295;</div>
+          <h4>Share Your Expertise</h4>
+          <p>Offer your skills to others and receive opportunities to learn in return.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="feature">
+          <div class="card-icon">&#128101;</div>
+          <h4>Build a Network</h4>
+          <p>Connect with like-minded peers and grow your learning community.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+<!-- Testimonials Section -->
+<section id="testimonials" class="section" style="background-color: #d0f0eb;">
+  <div class="container">
+    <h2 class="text-center mb-5" style="color: #0b2545;">What Our Users Say</h2>
+    <div class="row justify-content-center">
+      <div class="col-md-4">
+        <div class="testimonial">
+          <p>"SkillSwap helped me learn web development from my peers for free. Amazing experience!"</p>
+          <h5>- Priya S.</h5>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="testimonial">
+          <p>"I shared my graphic design skills and also learned photography from others. Highly recommended."</p>
+          <h5>- Raj K.</h5>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Footer -->
+<footer>
+  <p>&copy; 2025 SkillSwap | All Rights Reserved</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
