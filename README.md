@@ -43,7 +43,9 @@
 2. 🛠️ Import into **Eclipse** as a *Dynamic Web Project*
 3. 🐬 Install **XAMPP** and set up MySQL database
 4. 🔥 Deploy on **Apache Tomcat**
-5. 🌐 Access it via: http://localhost:8080/projectname ---
+5. 🌐 Access it via: http://localhost:8080/projectname
+
+---
 
 ## 👨‍💻 Author **Krishna Patil** 
 📧 Email: krishnapatil.9185@gmail.com
