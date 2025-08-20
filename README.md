@@ -1,11 +1,5 @@
 # ⚡ SkillSwap – Student Skill Exchange Platform  
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)  
-![JSP](https://img.shields.io/badge/JSP-007396?style=for-the-badge&logo=java&logoColor=white)  
-![Servlet](https://img.shields.io/badge/Servlets-4A154B?style=for-the-badge&logo=java&logoColor=white)  
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)  
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)  
-
 ---
 
 > 🚀 A platform where students can **share skills, learn from peers, and collaborate – all without money**.  
